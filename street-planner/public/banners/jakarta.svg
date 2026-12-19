@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 480" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17484B"/>
+      <stop offset="55%" stop-color="#1F7F86"/>
+      <stop offset="100%" stop-color="#E0832B"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#FDDCC4" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#E0832B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="480" fill="url(#sky)"/>
+  <circle cx="1180" cy="230" r="140" fill="url(#glow)"/>
+  <circle cx="1180" cy="230" r="54" fill="#FDDCC4" opacity="0.85"/>
+  <!-- Distant skyline -->
+  <path d="M0 480 V320 H90 V260 H150 V310 H210 V220 H275 V290 H340 V195 H395 V285 H470 V240 H540 V310 H620 V175 H685 V280 H770 V215 H840 V300 H920 V250 H985 V290 H1070 V185 H1130 V290 H1220 V225 H1300 V300 H1390 V245 H1470 V305 H1600 V480 Z" fill="#13383B" opacity="0.65"/>
+  <!-- Monas silhouette -->
+  <path d="M780 480 L793 210 L784 205 L800 110 L816 205 L807 210 L820 480 Z" fill="#0C1520"/>
+  <path d="M795 110 C795 96, 805 90, 800 76 C806 88, 808 98, 804 110 Z" fill="#E0832B"/>
+  <!-- Foreground skyline -->
+  <path d="M0 480 V360 H120 V305 H200 V350 H300 V285 H380 V340 H490 V315 H580 V365 H710 V340 H890 V355 H1020 V295 H1110 V345 H1250 V280 H1340 V355 H1480 V320 H1600 V480 Z" fill="#0C1520" opacity="0.9"/>
+</svg>

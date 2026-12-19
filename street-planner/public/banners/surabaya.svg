@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 480" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17484B"/>
+      <stop offset="55%" stop-color="#28767A"/>
+      <stop offset="100%" stop-color="#E0832B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="480" fill="url(#sky)"/>
+  <circle cx="1220" cy="240" r="78" fill="#FDDCC4" opacity="0.8"/>
+  <!-- Suramadu-style cable bridge -->
+  <path d="M0 365 Q800 345 1600 365" stroke="#0C1520" stroke-width="8" fill="none" opacity="0.55"/>
+  <path d="M380 356 L420 210 L460 356 M1140 356 L1180 210 L1220 356" stroke="#13383B" stroke-width="6" fill="none" opacity="0.7"/>
+  <!-- Tugu Pahlawan silhouette -->
+  <path d="M775 480 L793 155 L800 120 L807 155 L825 480 Z" fill="#0C1520"/>
+  <path d="M0 400 H1600 V480 H0 Z" fill="#0C1520" opacity="0.88"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 480" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17484B"/>
+      <stop offset="55%" stop-color="#1F7F86"/>
+      <stop offset="100%" stop-color="#E0832B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="480" fill="url(#sky)"/>
+  <circle cx="800" cy="240" r="90" fill="#FDDCC4" opacity="0.7"/>
+  <!-- Mount Merapi silhouette -->
+  <path d="M540 390 L820 175 L960 205 L1260 390 Z" fill="#17484B" opacity="0.6"/>
+  <!-- Prambanan spires -->
+  <path d="M0 480 V385 H480 L500 300 L520 385 H560 L585 255 L610 385 H650 L685 185 L720 385 H765 L795 245 L825 385 H870 L895 290 L920 385 H1600 V480 Z" fill="#0C1520" opacity="0.92"/>
+</svg>

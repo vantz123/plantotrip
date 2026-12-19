@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 480" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17484B"/>
+      <stop offset="55%" stop-color="#1F7F86"/>
+      <stop offset="100%" stop-color="#E0832B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="480" fill="url(#sky)"/>
+  <circle cx="1120" cy="220" r="84" fill="#FDDCC4" opacity="0.82"/>
+  <!-- Mount Agung silhouette -->
+  <path d="M180 390 L480 180 L760 390 Z" fill="#17484B" opacity="0.55"/>
+  <!-- Cliff & Pura Uluwatu silhouette -->
+  <path d="M0 360 Q450 320 920 355 L1180 265 L1260 275 L1290 365 L1600 375 V480 H0 Z" fill="#0C1520" opacity="0.9"/>
+  <path d="M1195 268 V215 H1220 V268 M1185 232 H1230 M1190 218 H1225" stroke="#0C1520" stroke-width="6" fill="none"/>
+</svg>

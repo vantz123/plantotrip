@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 480" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17484B"/>
+      <stop offset="60%" stop-color="#1F7F86"/>
+      <stop offset="100%" stop-color="#FDDCC4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="480" fill="url(#sky)"/>
+  <circle cx="380" cy="180" r="68" fill="#FDDCC4" opacity="0.75"/>
+  <!-- Misty mountains -->
+  <path d="M0 320 Q280 210 560 270 T1120 250 T1600 290 V480 H0 Z" fill="#17484B" opacity="0.55"/>
+  <path d="M0 350 Q350 265 720 320 T1600 310 V480 H0 Z" fill="#143D40" opacity="0.8"/>
+  <!-- Tea plantation terraced hills -->
+  <path d="M0 390 Q420 330 860 395 T1600 375 V480 H0 Z" fill="#17484B"/>
+  <path d="M0 425 Q460 375 940 425 T1600 410 V480 H0 Z" fill="#0C1520" opacity="0.85"/>
+  <!-- Subtle Whoosh sleek train silhouette on bridge -->
+  <rect x="0" y="348" width="1600" height="4" fill="#B9A08A" opacity="0.45"/>
+  <path d="M980 342 L1170 342 Q1190 342 1198 348 L972 348 Z" fill="#FDDCC4" opacity="0.9"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 480" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17484B"/>
+      <stop offset="52%" stop-color="#1F7F86"/>
+      <stop offset="100%" stop-color="#FDDCC4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="480" fill="url(#sky)"/>
+  <circle cx="480" cy="210" r="82" fill="#FDDCC4" opacity="0.8"/>
+  <!-- Semeru & Bromo Tengger -->
+  <path d="M0 395 L320 265 L490 315 L760 155 L1040 320 L1320 245 L1600 375 V480 H0 Z" fill="#17484B" opacity="0.72"/>
+  <path d="M0 410 Q400 355 800 400 T1600 385 V480 H0 Z" fill="#0C1520" opacity="0.9"/>
+</svg>
