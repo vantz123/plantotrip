@@ -2,12 +2,13 @@
 @import "leaflet/dist/leaflet.css";
 
 :root {
+  color-scheme: light;
   --bg: #FDEFE3;
   --surface: #FFFFFF;
   --surface-soft: #FFF7F0;
   --ink: #2E1A17;
-  --ink-soft: #51605A;
-  --line: #E8D6C5;
+  --ink-soft: #4A5953;
+  --line: #E2CEBC;
   --sand: #B9A08A;
 
   --primary: #1F7F86;
@@ -25,19 +26,20 @@
   --shadow: 0 1px 2px rgba(46, 26, 23, 0.06), 0 8px 24px rgba(46, 26, 23, 0.06);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0C1520;
-    --surface: #14222B;
-    --surface-soft: #1A2B35;
-    --ink: #FDEFE3;
-    --ink-soft: #B9A08A;
-    --line: #26404A;
-    --primary-soft: #17383D;
-    --warn-bg: #3D2516;
-    --warn: #FDDCC4;
-    --shadow: 0 1px 2px rgba(0, 0, 0, 0.25), 0 8px 24px rgba(0, 0, 0, 0.25);
-  }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0E1A24;
+  --surface: #162632;
+  --surface-soft: #1E3240;
+  --ink: #FAF3EC;
+  --ink-soft: #C9B9AA;
+  --line: #2B4554;
+  --primary: #2B9CA4;
+  --primary-deep: #17484B;
+  --primary-soft: #1A3C42;
+  --warn-bg: #4A2D19;
+  --warn: #FFE0C7;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 24px rgba(0, 0, 0, 0.35);
 }
 
 @theme {
@@ -82,6 +84,11 @@
 
   input, select, textarea, button {
     font-family: inherit;
+  }
+
+  input, select, textarea {
+    color: var(--ink);
+    background-color: var(--surface);
   }
 
   .tabular-nums {

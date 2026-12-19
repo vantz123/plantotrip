@@ -407,7 +407,7 @@ export function ItineraryBudgetTab({
             return (
               <section
                 key={day.day}
-                className="print-break-inside-avoid rounded-2xl border p-4 md:p-5"
+                className="print-break-inside-avoid rounded-2xl border p-4 md:p-5 text-[#2E1A17]"
                 style={{ background: style.bg, borderColor: style.border }}
               >
                 <div className="mb-3 flex flex-wrap items-start justify-between gap-2">

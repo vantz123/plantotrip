@@ -7,6 +7,8 @@ import {
   Clock,
   Compass,
   LayoutGrid,
+  Moon,
+  Sun,
   TrainFront,
   X,
 } from 'lucide-react';
@@ -158,6 +160,22 @@ export function App() {
   const [inspectTarget, setInspectTarget] = useState<
     { type: 'dest'; item: Destination } | { type: 'hotel'; item: Hotel } | null
   >(null);
+  const [theme, setTheme] = useState<'light' | 'dark'>(() => {
+    try {
+      return localStorage.getItem('street_planner_theme') === 'dark' ? 'dark' : 'light';
+    } catch {
+      return 'light';
+    }
+  });
+
+  useEffect(() => {
+    document.documentElement.setAttribute('data-theme', theme);
+    try {
+      localStorage.setItem('street_planner_theme', theme);
+    } catch {
+      // ignore
+    }
+  }, [theme]);
 
   useEffect(() => {
     try {
@@ -553,6 +571,23 @@ export function App() {
                   <strong className="tabular-nums">{totalScheduledStops} tempat</strong>
                 </div>
               )}
+
+              <button
+                type="button"
+                onClick={() => setTheme((t) => (t === 'light' ? 'dark' : 'light'))}
+                title={theme === 'light' ? 'Ganti ke mode gelap' : 'Ganti ke mode terang'}
+                className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1.5 text-xs font-semibold text-white backdrop-blur-md transition-colors hover:bg-white/25"
+              >
+                {theme === 'light' ? (
+                  <>
+                    <Moon className="h-3.5 w-3.5" /> Gelap
+                  </>
+                ) : (
+                  <>
+                    <Sun className="h-3.5 w-3.5" /> Terang
+                  </>
+                )}
+              </button>
 
               <button
                 type="button"
